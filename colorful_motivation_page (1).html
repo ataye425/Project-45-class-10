@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6c35d8">
+  <title>Dream Big • Work Hard</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; font-family: Arial, Helvetica, sans-serif;
+      color: #fff; overflow-x: hidden;
+      background: linear-gradient(135deg, #6c35d8, #ec4899 52%, #ff9f43);
+      display: grid; place-items: center; padding: 28px 16px;
+    }
+    .glow { position: fixed; width: 280px; height: 280px; border-radius: 50%;
+      filter: blur(70px); opacity: .35; pointer-events: none; }
+    .one { background: #fff500; top: -90px; left: -70px; }
+    .two { background: #00e5ff; bottom: -100px; right: -60px; }
+    .card {
+      position: relative; width: min(760px, 100%); padding: clamp(28px, 6vw, 58px);
+      text-align: center; border: 1px solid rgba(255,255,255,.35);
+      border-radius: 30px; background: rgba(255,255,255,.14);
+      box-shadow: 0 24px 70px rgba(48, 12, 90, .28);
+      backdrop-filter: blur(16px);
+    }
+    .tag { display: inline-block; padding: 9px 16px; border-radius: 999px;
+      background: rgba(255,255,255,.2); font-size: .82rem; letter-spacing: 2px;
+      text-transform: uppercase; font-weight: 700; }
+    h1 { margin: 24px 0 14px; font-size: clamp(2.6rem, 8vw, 5rem);
+      line-height: .98; letter-spacing: -2px; }
+    h1 span { color: #fff36b; }
+    .intro { max-width: 570px; margin: 0 auto; color: #fff8ff;
+      font-size: clamp(1rem, 2.5vw, 1.2rem); line-height: 1.7; }
+    .quote { margin: 32px auto; padding: 20px; max-width: 560px;
+      border-left: 4px solid #fff36b; border-radius: 12px;
+      background: rgba(255,255,255,.12); font-size: 1.1rem; line-height: 1.6; }
+    .quote strong { color: #fff36b; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      margin-top: 8px; padding: 17px 30px; border-radius: 999px;
+      color: #4b197c; background: #fff36b; text-decoration: none;
+      font-size: 1.05rem; font-weight: 800; letter-spacing: .3px;
+      box-shadow: 0 10px 28px rgba(28, 10, 55, .25);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .button:hover { transform: translateY(-4px) scale(1.03);
+      box-shadow: 0 16px 34px rgba(28, 10, 55, .32); }
+    .button:focus-visible { outline: 3px solid white; outline-offset: 5px; }
+    .footer { margin-top: 30px; font-size: .9rem; color: rgba(255,255,255,.82); }
+    .spark { font-size: 1.5rem; margin: 0 5px; }
+  </style>
+</head>
+<body>
+  <div class="glow one"></div><div class="glow two"></div>
+  <main class="card">
+    <div class="tag">✨ Your future starts today</div>
+    <h1>Dream Big.<br><span>Work Hard.</span></h1>
+    <p class="intro">Every small step takes you closer to your goal. Stay focused, keep learning, and believe in the progress you make every day.</p>
+    <div class="quote">“Success is the sum of small efforts, repeated day in and day out.”<br><strong>Keep going. Your hard work matters!</strong></div>
+    <a class="button" href="https://next.edustream.indevs.in/batch/635f99c9-36f5-480f-af0c-81bf7e5a8f5b" target="_blank" rel="noopener noreferrer">
+      🚀 Click Here for Batch <span aria-hidden="true">↗</span>
+    </a>
+    <div class="footer"><span class="spark">🌈</span> Stay positive • Stay consistent • Make it happen <span class="spark">⭐</span><br><span style="display:inline-block;margin-top:14px;font-weight:700;color:#fff36b;letter-spacing:1px;">Created by Ataye Rasool</span></div>
+  </main>
+</body>
+</html>
